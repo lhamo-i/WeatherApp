@@ -1,0 +1,23 @@
+<resources>
+    <!-- Raw palette provided by the user -->
+    <color name="palette_dark">#3E3239</color>
+    <color name="palette_plum">#6B5560</color>
+    <color name="palette_mauve">#9E8189</color>
+    <color name="palette_rose">#C7A9A3</color>
+    <color name="palette_cream">#E8D2C4</color>
+    <color name="palette_ivory">#F7EFE7</color>
+
+    <!-- Semantic aliases used throughout the app's layouts/themes -->
+    <color name="primary">#6B5560</color>          <!-- palette_plum: toolbar, primary buttons -->
+    <color name="primary_dark">#3E3239</color>      <!-- palette_dark: status bar, headings -->
+    <color name="accent">#9E8189</color>            <!-- palette_mauve: secondary buttons, switch -->
+    <color name="surface">#E8D2C4</color>           <!-- palette_cream: cards -->
+    <color name="border">#C7A9A3</color>            <!-- palette_rose: dividers, outlines -->
+    <color name="background_light">#F7EFE7</color>  <!-- palette_ivory: screen background -->
+    <color name="text_secondary">#6B5560</color>    <!-- palette_plum: secondary text -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#3E3239</color>             <!-- palette_dark used instead of pure black -->
+
+    <!-- Kept intentionally outside the palette so error states remain clearly legible -->
+    <color name="error_red">#B3261E</color>
+</resources>
